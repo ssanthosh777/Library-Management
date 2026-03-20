@@ -1,6 +1,6 @@
 # Library-Management
-# NAME:KARTHICK V
-# REG NO:212223040086
+# NAME: SANTHOSH S
+# REG NO:212224100052
 ### AIM:
 To study the problem statement, SRS document and draw all the UML diagrams of a Library Management System.
 ### PROBLEM STATEMENT:
